@@ -10,10 +10,16 @@ car-app-backend も odb-serial を利用している。
 
 ## Backend server
  ### requirement
-  - WiFi
+  - WiFi (AP Service)
   - Serial Port
   - Low energy(5V/1.2A以下)
   - High temparature environment.
+ 
+ ### 試作機 (Prototype) : PINE64 (ARM64)
+  - Same CPU to Raspberry Pi 3+
+  - Memory x2 from RP3 (2GB)
+  - DC 5V @ 2A, 3.7V
+  - 0 ~ 70 °C (RSP is 0 ~ 50 °C) Note: based on WiFi/Bluetooth Dangle
 
 ## Deployment : Meteor
  - https://meteor-universal.tumblr.com/
